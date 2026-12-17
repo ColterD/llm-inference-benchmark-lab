@@ -1,0 +1,254 @@
+[
+  {
+    "case": "p1-r1",
+    "run": "baseline",
+    "rate": 93.0,
+    "finish": "length",
+    "output": 1
+  },
+  {
+    "case": "p2-r1",
+    "run": "baseline",
+    "rate": 91.7,
+    "finish": "length",
+    "output": 1
+  },
+  {
+    "case": "p3-r1",
+    "run": "baseline",
+    "rate": 92.4,
+    "finish": "length",
+    "output": 1
+  },
+  {
+    "case": "p4-r1",
+    "run": "baseline",
+    "rate": 94.6,
+    "finish": "stop",
+    "output": 1
+  },
+  {
+    "case": "p5-r1",
+    "run": "baseline",
+    "rate": 89.8,
+    "finish": "stop",
+    "output": 1
+  },
+  {
+    "case": "p6-r1",
+    "run": "baseline",
+    "rate": 94.9,
+    "finish": "stop",
+    "output": 1
+  },
+  {
+    "case": "p1-r2",
+    "run": "baseline",
+    "rate": 95.4,
+    "finish": "length",
+    "output": 1
+  },
+  {
+    "case": "p2-r2",
+    "run": "baseline",
+    "rate": 94.0,
+    "finish": "length",
+    "output": 1
+  },
+  {
+    "case": "p3-r2",
+    "run": "baseline",
+    "rate": 96.9,
+    "finish": "length",
+    "output": 1
+  },
+  {
+    "case": "p4-r2",
+    "run": "baseline",
+    "rate": 85.5,
+    "finish": "stop",
+    "output": 1
+  },
+  {
+    "case": "p5-r2",
+    "run": "baseline",
+    "rate": 95.8,
+    "finish": "stop",
+    "output": 1
+  },
+  {
+    "case": "p6-r2",
+    "run": "baseline",
+    "rate": 90.4,
+    "finish": "stop",
+    "output": 1
+  },
+  {
+    "case": "p1-r1",
+    "run": "draft",
+    "rate": 177.2,
+    "finish": "length",
+    "output": 1
+  },
+  {
+    "case": "p2-r1",
+    "run": "draft",
+    "rate": 125.2,
+    "finish": "length",
+    "output": 1
+  },
+  {
+    "case": "p3-r1",
+    "run": "draft",
+    "rate": 108.5,
+    "finish": "length",
+    "output": 2
+  },
+  {
+    "case": "p4-r1",
+    "run": "draft",
+    "rate": 151.9,
+    "finish": "stop",
+    "output": 1
+  },
+  {
+    "case": "p5-r1",
+    "run": "draft",
+    "rate": 123.3,
+    "finish": "stop",
+    "output": 1
+  },
+  {
+    "case": "p6-r1",
+    "run": "draft",
+    "rate": 155.1,
+    "finish": "stop",
+    "output": 1
+  },
+  {
+    "case": "p1-r2",
+    "run": "draft",
+    "rate": 177.0,
+    "finish": "length",
+    "output": 1
+  },
+  {
+    "case": "p2-r2",
+    "run": "draft",
+    "rate": 119.4,
+    "finish": "length",
+    "output": 1
+  },
+  {
+    "case": "p3-r2",
+    "run": "draft",
+    "rate": 101.8,
+    "finish": "length",
+    "output": 2
+  },
+  {
+    "case": "p4-r2",
+    "run": "draft",
+    "rate": 145.8,
+    "finish": "stop",
+    "output": 1
+  },
+  {
+    "case": "p5-r2",
+    "run": "draft",
+    "rate": 134.3,
+    "finish": "stop",
+    "output": 1
+  },
+  {
+    "case": "p6-r2",
+    "run": "draft",
+    "rate": 136.6,
+    "finish": "stop",
+    "output": 1
+  },
+  {
+    "case": "p1-r1",
+    "run": "repeat",
+    "rate": 220.4,
+    "finish": "length",
+    "output": 1
+  },
+  {
+    "case": "p2-r1",
+    "run": "repeat",
+    "rate": 130.3,
+    "finish": "length",
+    "output": 1
+  },
+  {
+    "case": "p3-r1",
+    "run": "repeat",
+    "rate": 119.1,
+    "finish": "length",
+    "output": 2
+  },
+  {
+    "case": "p4-r1",
+    "run": "repeat",
+    "rate": 138.6,
+    "finish": "stop",
+    "output": 1
+  },
+  {
+    "case": "p5-r1",
+    "run": "repeat",
+    "rate": 111.8,
+    "finish": "stop",
+    "output": 1
+  },
+  {
+    "case": "p6-r1",
+    "run": "repeat",
+    "rate": 181.2,
+    "finish": "stop",
+    "output": 1
+  },
+  {
+    "case": "p1-r2",
+    "run": "repeat",
+    "rate": 224.2,
+    "finish": "length",
+    "output": 1
+  },
+  {
+    "case": "p2-r2",
+    "run": "repeat",
+    "rate": 115.0,
+    "finish": "length",
+    "output": 1
+  },
+  {
+    "case": "p3-r2",
+    "run": "repeat",
+    "rate": 120.4,
+    "finish": "length",
+    "output": 2
+  },
+  {
+    "case": "p4-r2",
+    "run": "repeat",
+    "rate": 174.0,
+    "finish": "stop",
+    "output": 1
+  },
+  {
+    "case": "p5-r2",
+    "run": "repeat",
+    "rate": 123.2,
+    "finish": "stop",
+    "output": 1
+  },
+  {
+    "case": "p6-r2",
+    "run": "repeat",
+    "rate": 185.5,
+    "finish": "stop",
+    "output": 1
+  }
+]
